@@ -7,6 +7,7 @@
 **Student:** Hussnain Ahmad (242816), BSCS V-C
 **University:** Air University, Islamabad, Pakistan
 **Mode:** Solo
+**Live Interface:** https://examforge-ai-242816.vercel.app
 
 ## The Problem
 
@@ -71,10 +72,10 @@ perfect papers exist in it. The GA's advantage is **reliability** - it found
 a perfect paper in every run, random search missed in 4 out of 20 runs.
 Random search is slightly faster per run.
 
-Demo paper (menu option 1, seed 42): 11 questions, 50/50 marks, 8/10 topics,
+Demo paper (interface Generate button, seed 42): 11 questions, 50/50 marks, 8/10 topics,
 Easy 30% / Medium 50% / Hard 20%, fitness 100.00.
 
-Failure test (menu option 3): asking for a 500-mark paper fails - the whole
+Failure test (interface Failure Test button): asking for a 500-mark paper fails - the whole
 bank only has 440 marks, so the GA selects all 80 questions and reaches
 440/500. The GA cannot create marks that do not exist in the bank.
 
@@ -82,7 +83,10 @@ bank only has 440 marks, so the GA selects all 80 questions and reaches
 
 | File | Purpose |
 |---|---|
-| `main.py` | Command-line menu (run this file) |
+| `index.html` | Web interface frontend (deployed on Vercel) |
+| `api/` | Python serverless API functions for Vercel |
+| `app.py` | Local interface server, no extra library needed |
+| `main.py` | Command-line menu (offline backup) |
 | `exam_generator.py` | GA, fitness function, random-search baseline |
 | `questions.csv` | 80-question CS344 question bank |
 | `convergence.png` | Best fitness per generation graph |
@@ -90,17 +94,38 @@ bank only has 440 marks, so the GA selects all 80 questions and reaches
 | `242816_ExamForge_AI_Report.docx` | Project report |
 | `242816_ExamForge_AI_Viva_Prep.docx` | Viva preparation notes |
 
-## How to Run (PyCharm)
+## Interface
+
+Live on Vercel: https://examforge-ai-242816.vercel.app
+
+The interface lets you change total marks, minimum topics, seed, population
+size and generations. It shows the generated paper, fitness score, difficulty
+mix, GA convergence graph, GA vs random comparison, failure test, and a
+download-paper button.
+
+- `index.html` is the frontend.
+- `api/generate.py`, `api/compare.py` and `api/failure.py` are Python
+  serverless functions on Vercel.
+- `exam_generator.py` contains the actual Genetic Algorithm logic.
+- `vercel.json` includes `questions.csv` and the GA code with the API
+  functions so the live deployment works fully.
+
+## How to Run Locally
+
+Interface:
+
+1. Run `python app.py` in this folder.
+2. Open http://localhost:8000 in your browser.
+
+Offline backup in PyCharm:
 
 1. Open this project folder in PyCharm.
-2. Make sure `questions.csv` is in the same folder as `main.py`.
-3. Right-click `main.py` and choose **Run 'main'**.
-4. Menu: `1` generate 50-mark paper, `2` compare GA with random search
+2. Right-click `main.py` and choose **Run 'main'**.
+3. Menu: `1` generate 50-mark paper, `2` compare GA with random search
    (20 runs, also saves the two graphs), `3` failure test, `4` exit.
 
-Option 2 needs matplotlib for the graphs (`pip install matplotlib`).
-Options 1 and 3 work without it. No website, database, API, model training
-or large downloads are used - plain Python only.
+The interface needs no extra library. Only menu option 2 in `main.py` needs
+matplotlib for saving graph files (`pip install matplotlib`).
 
 ## Course Outcomes
 
