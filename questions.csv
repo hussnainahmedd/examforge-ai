@@ -1,0 +1,81 @@
+id,question,topic,week,marks,difficulty
+1,Define Artificial Intelligence in your own words.,Introduction and Agents,1,2,Easy
+2,What is a rational agent?,Introduction and Agents,2,2,Easy
+3,Differentiate between weak AI and strong AI with examples.,Introduction and Agents,1,5,Easy
+4,Explain the structure of a simple reflex agent.,Introduction and Agents,2,5,Medium
+5,Compare model-based and goal-based agents.,Introduction and Agents,2,5,Medium
+6,Design a utility-based agent for a smart traffic system and explain its components.,Introduction and Agents,2,10,Medium
+7,Analyze ethical issues of AI in the Pakistan context.,Introduction and Agents,1,5,Hard
+8,Evaluate which agent type is best for a self-driving car and justify your answer.,Introduction and Agents,2,10,Hard
+9,Define state space and goal test in problem solving.,Search,3,2,Easy
+10,What is the difference between BFS and DFS?,Search,3,2,Easy
+11,Explain iterative deepening depth-first search.,Search,3,5,Easy
+12,Compare uniform cost search and A star search.,Search,4,5,Medium
+13,Explain admissible and consistent heuristics.,Search,4,5,Medium
+14,Apply A star search on a given graph and show all steps.,Search,4,10,Medium
+15,Analyze when bidirectional search is better than BFS.,Search,4,5,Hard
+16,Evaluate completeness and optimality of major search strategies.,Search,4,10,Hard
+17,Define a Constraint Satisfaction Problem.,CSP,5,2,Easy
+18,What are variables domains and constraints in a CSP?,CSP,5,2,Easy
+19,Explain map coloring as a CSP.,CSP,5,5,Easy
+20,Explain backtracking search for CSPs.,CSP,5,5,Medium
+21,Differentiate between forward checking and arc consistency.,CSP,5,5,Medium
+22,Solve a given N-Queens problem using backtracking and show the search tree.,CSP,5,10,Medium
+23,Analyze why variable ordering matters in CSPs.,CSP,5,5,Hard
+24,Evaluate CSP methods for university timetabling.,CSP,5,10,Hard
+25,Define a Markov chain.,Markov Models,6,2,Easy
+26,What is the Markov assumption?,Markov Models,6,2,Easy
+27,Explain transition probabilities with a weather example.,Markov Models,6,5,Easy
+28,Differentiate between Markov chains and Hidden Markov Models.,Markov Models,6,5,Medium
+29,Explain states actions and rewards in a Markov Decision Process.,Markov Models,6,5,Medium
+30,Apply the Viterbi idea to find the most likely hidden state sequence in a given example.,Markov Models,6,10,Medium
+31,Analyze limitations of the Markov assumption in real systems.,Markov Models,6,5,Hard
+32,Evaluate HMMs for Roman-Urdu part-of-speech tagging.,Markov Models,6,10,Hard
+33,Define adversarial search.,Adversarial Search,7,2,Easy
+34,What is a game tree?,Adversarial Search,7,2,Easy
+35,Explain the minimax algorithm.,Adversarial Search,7,5,Easy
+36,Explain alpha-beta pruning with an example.,Adversarial Search,7,5,Medium
+37,Differentiate between minimax and expectimax.,Adversarial Search,7,5,Medium
+38,Apply minimax with alpha-beta pruning on a given game tree and mark pruned branches.,Adversarial Search,7,10,Medium
+39,Analyze the effect of move ordering on alpha-beta pruning.,Adversarial Search,7,5,Hard
+40,Evaluate evaluation functions for an Othello playing agent.,Adversarial Search,7,10,Hard
+41,Define a Genetic Algorithm.,Genetic Algorithms,8,2,Easy
+42,What is a chromosome in a Genetic Algorithm?,Genetic Algorithms,8,2,Easy
+43,Explain selection crossover and mutation.,Genetic Algorithms,8,5,Easy
+44,Differentiate between fitness and objective function.,Genetic Algorithms,8,5,Medium
+45,Explain elitism and tournament selection.,Genetic Algorithms,8,5,Medium
+46,Apply a Genetic Algorithm to the Eight Queens problem and explain encoding and fitness.,Genetic Algorithms,8,10,Medium
+47,Analyze the effect of very high and very low mutation rates.,Genetic Algorithms,8,5,Hard
+48,Evaluate Genetic Algorithms for exam paper generation against random selection.,Genetic Algorithms,8,10,Hard
+49,Define a knowledge base.,Knowledge-Based Agents,9,2,Easy
+50,What is propositional logic?,Knowledge-Based Agents,9,2,Easy
+51,Explain entailment and inference.,Knowledge-Based Agents,9,5,Easy
+52,Compare forward chaining and backward chaining.,Knowledge-Based Agents,10,5,Medium
+53,Explain knowledge representation in expert systems.,Knowledge-Based Agents,10,5,Medium
+54,Convert given sentences to CNF and apply resolution to prove a conclusion.,Knowledge-Based Agents,9,10,Medium
+55,Analyze limitations of rule-based expert systems.,Knowledge-Based Agents,10,5,Hard
+56,Evaluate a crop disease advisory expert system with explanation facility.,Knowledge-Based Agents,10,10,Hard
+57,Define a perceptron.,Neural Networks,11,2,Easy
+58,What is an activation function?,Neural Networks,11,2,Easy
+59,Explain weights and bias in a neural network.,Neural Networks,11,5,Easy
+60,Differentiate between perceptron and multi-layer perceptron.,Neural Networks,11,5,Medium
+61,Explain gradient descent in simple words.,Neural Networks,11,5,Medium
+62,Explain backpropagation step by step for a small neural network.,Neural Networks,11,10,Medium
+63,Analyze why a single perceptron cannot solve XOR.,Neural Networks,11,5,Hard
+64,Evaluate neural networks for image classification with advantages and limitations.,Neural Networks,11,10,Hard
+65,Define Natural Language Processing.,Generative Models and NLP,13,2,Easy
+66,What is a large language model?,Generative Models and NLP,12,2,Easy
+67,Explain sentiment analysis with an example.,Generative Models and NLP,13,5,Easy
+68,Differentiate between BERT and GPT models.,Generative Models and NLP,13,5,Medium
+69,Explain prompting techniques for generative AI.,Generative Models and NLP,12,5,Medium
+70,Explain the transformer idea and attention in simple words.,Generative Models and NLP,13,10,Medium
+71,Analyze challenges and ethics of generative models.,Generative Models and NLP,12,5,Hard
+72,Evaluate agentic NLP applications with risks and benefits.,Generative Models and NLP,12,10,Hard
+73,Define supervised and unsupervised learning.,Machine Learning,14,2,Easy
+74,What is regression?,Machine Learning,15,2,Easy
+75,Explain K-means clustering with an example.,Machine Learning,15,5,Easy
+76,Differentiate between classification and regression.,Machine Learning,14,5,Medium
+77,Explain decision trees and overfitting.,Machine Learning,15,5,Medium
+78,Apply KNN and logistic regression ideas to a given dataset problem and compare them.,Machine Learning,14,10,Medium
+79,Analyze why scaling matters for distance-based models.,Machine Learning,15,5,Hard
+80,Evaluate Bayesian methods for prediction with advantages and limitations.,Machine Learning,15,10,Hard

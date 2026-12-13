@@ -1,34 +1,52 @@
-# CS344L Exam Paper Generator
+# ExamForge AI
 
-**Course:** CS344L Artificial Intelligence Lab  
-**Topic:** 14 - Exam Paper Generator (Genetic Algorithms, Week 8)  
-**Student:** Hussnain Ahmad (242816)  
+### Genetic Algorithm Exam Paper Generator
+
+**Course:** CS344L Artificial Intelligence Lab
+**Topic:** 14 - Exam Paper Generator (Genetic Algorithms, Week 8)
+**Student:** Hussnain Ahmad (242816), BSCS V-C
+**University:** Air University, Islamabad, Pakistan
 **Mode:** Solo
 
-## Idea
+## The Problem
 
-A simple Python program that uses a Genetic Algorithm to select questions from a CS344 question bank and build an exam paper that balances:
+Making a balanced exam paper by hand takes time. The teacher has to hit the
+exact total marks, cover enough topics from the course outline, and keep a
+fair mix of easy, medium and hard questions. ExamForge AI uses a Genetic
+Algorithm (GA) to search for a good combination of questions from a small
+CS344 question bank.
 
-- Total marks
-- Topic coverage
-- Difficulty spread
+Target paper:
 
-The Genetic Algorithm will be compared with a simple random-selection baseline using measured results. Failure cases will also be reported honestly.
+- Total marks: **50**
+- Topic coverage: **at least 8 out of 10** course topics
+- Difficulty mix by marks: **Easy 30%, Medium 50%, Hard 20%**
 
-## Easy Scope
+## How It Works (simple words)
 
-- Plain Python in PyCharm
-- One small CSV question bank
-- Simple binary chromosome: `1` means a question is selected, `0` means it is not
-- Command-line interface only
-- One random baseline
-- Two graphs
-- One impossible-request failure test
-- No website, database, API, model training, or large downloads
+- One **chromosome** = one possible paper. It is 80 bits long, one bit per
+  question in the bank. `1` = question selected, `0` = not selected.
+- **Fitness** starts at 100 and subtracts penalties: 2 points per mark away
+  from 50, 5 points per missing topic (below 8), and 0.4 x the total
+  difficulty difference from the 30/50/20 target. 100 is a perfect paper.
+- **Selection:** tournament selection (pick 3 random papers, fittest wins).
+- **Crossover:** single-point crossover with rate 0.8.
+- **Mutation:** each bit flips with probability 0.02.
+- **Elitism:** the best 2 papers of each generation survive unchanged.
+- Population 60, generations 150.
 
-## Question Bank Plan
+## Baseline
 
-80 questions in total: 10 course groups with 8 questions each.
+To check if the GA is actually useful, it is compared with **random search**:
+generate completely random papers and keep the best one. The comparison is
+fair because both methods evaluate the same number of papers
+(GA: 60 x 151 = 9060, random search: 9060 trials), using the same seeds.
+
+## Question Bank
+
+`questions.csv` has **80 questions**: 10 course groups x 8 questions each,
+following the CS344 outline. Total bank marks = 440.
+Each question has: `id`, `question`, `topic`, `week`, `marks`, `difficulty`.
 
 1. Introduction and Agents (Weeks 1-2)
 2. Search (Weeks 3-4)
@@ -41,13 +59,52 @@ The Genetic Algorithm will be compared with a simple random-selection baseline u
 9. Generative Models and NLP (Weeks 12-13)
 10. Machine Learning (Weeks 14-15)
 
-Each question will have only these fields: `id`, `question`, `topic`, `week`, `marks`, and `difficulty`.
+## Measured Results (20 runs, seeds 0-19)
+
+| Method | Mean best fitness | Perfect papers (100) | Mean time |
+|---|---|---|---|
+| Genetic Algorithm | 100.00 | 20/20 | ~0.20 s |
+| Random Search | 99.38 | 16/20 | ~0.16 s |
+
+Honest reading: random search is close, because this bank is small and many
+perfect papers exist in it. The GA's advantage is **reliability** - it found
+a perfect paper in every run, random search missed in 4 out of 20 runs.
+Random search is slightly faster per run.
+
+Demo paper (menu option 1, seed 42): 11 questions, 50/50 marks, 8/10 topics,
+Easy 30% / Medium 50% / Hard 20%, fitness 100.00.
+
+Failure test (menu option 3): asking for a 500-mark paper fails - the whole
+bank only has 440 marks, so the GA selects all 80 questions and reaches
+440/500. The GA cannot create marks that do not exist in the bank.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `main.py` | Command-line menu (run this file) |
+| `exam_generator.py` | GA, fitness function, random-search baseline |
+| `questions.csv` | 80-question CS344 question bank |
+| `convergence.png` | Best fitness per generation graph |
+| `comparison.png` | GA vs random search graph |
+| `242816_ExamForge_AI_Report.docx` | Project report |
+| `242816_ExamForge_AI_Viva_Prep.docx` | Viva preparation notes |
+
+## How to Run (PyCharm)
+
+1. Open this project folder in PyCharm.
+2. Make sure `questions.csv` is in the same folder as `main.py`.
+3. Right-click `main.py` and choose **Run 'main'**.
+4. Menu: `1` generate 50-mark paper, `2` compare GA with random search
+   (20 runs, also saves the two graphs), `3` failure test, `4` exit.
+
+Option 2 needs matplotlib for the graphs (`pip install matplotlib`).
+Options 1 and 3 work without it. No website, database, API, model training
+or large downloads are used - plain Python only.
 
 ## Course Outcomes
 
-- **CLO-2 (Implement):** Implement a classical AI technique, the Genetic Algorithm.
-- **CLO-3 (Analyze):** Analyze measured results against a baseline and explain limitations.
-
-## Status
-
-Repository created. Project implementation has not started yet.
+- **CLO-2 (Implement):** Implement a classical AI technique, the Genetic
+  Algorithm (Week 8).
+- **CLO-3 (Analyze):** Analyze measured results against a baseline and
+  explain limitations honestly.
