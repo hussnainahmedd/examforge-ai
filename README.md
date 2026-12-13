@@ -7,7 +7,7 @@
 **Student:** Hussnain Ahmad (242816), BSCS V-C
 **University:** Air University, Islamabad, Pakistan
 **Mode:** Solo
-**Live Interface:** https://examforge-ai-242816.vercel.app
+**Live Interface:** https://examforge-ai-rust.vercel.app
 
 ## The Problem
 
@@ -96,19 +96,19 @@ bank only has 440 marks, so the GA selects all 80 questions and reaches
 
 ## Interface
 
-Live on Vercel: https://examforge-ai-242816.vercel.app
+Live on Vercel: https://examforge-ai-rust.vercel.app
 
 The interface lets you change total marks, minimum topics, seed, population
 size and generations. It shows the generated paper, fitness score, difficulty
 mix, GA convergence graph, GA vs random comparison, failure test, and a
-download-paper button.
+full-paper PDF download button and a text download button.
 
 - `index.html` is the frontend.
-- `api/generate.py`, `api/compare.py` and `api/failure.py` are Python
-  serverless functions on Vercel.
+- `api/generate.py`, `api/compare.py`, `api/failure.py` and `api/pdf.py` are
+  self-contained Python serverless functions on Vercel. The question bank is
+  embedded in the GA functions so deployment does not depend on file bundling.
 - `exam_generator.py` contains the actual Genetic Algorithm logic.
-- `vercel.json` includes `questions.csv` and the GA code with the API
-  functions so the live deployment works fully.
+- `api/pdf.py` generates the complete exam paper as a proper PDF.
 
 ## How to Run Locally
 
