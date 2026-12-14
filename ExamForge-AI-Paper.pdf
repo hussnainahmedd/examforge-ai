@@ -6,68 +6,119 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 4483 >>
+<< /Length 6377 >>
 stream
-0.024 0.239 0.165 rg 0 782 595 60 re f
-1 1 1 rg BT /F2 20 Tf 48 812 Td (ExamForge AI) Tj ET
-0.78 0.93 0.85 rg BT /F1 10 Tf 48 795 Td (CS344L Artificial Intelligence Lab  |  Topic 14  |  Genetic Algorithms) Tj ET
-0.06 0.14 0.11 rg BT /F2 15 Tf 48 752 Td (Air University, Islamabad) Tj ET
-0.35 0.42 0.38 rg BT /F1 11 Tf 48 732 Td (Department of Computer Science) Tj ET
-0.06 0.14 0.11 rg BT /F2 22 Tf 48 704 Td (Generated Exam Paper) Tj ET
-0.03 0.48 0.29 rg BT /F2 11 Tf 48 680 Td (Total Marks: 50 / 50    Topics Covered: 8 / 10    Fitness Score: 100.00) Tj ET
-0.35 0.42 0.38 rg BT /F1 10 Tf 48 660 Td (Student: Hussnain Ahmad \(242816\)  |  BSCS V-C  |  Generated using a Genetic Algorithm) Tj ET
-0.82 0.89 0.85 RG 1 w 48 642 m 547 642 l S
-0.06 0.14 0.11 rg BT /F2 13 Tf 48 618 Td (Instructions) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 601 Td (-  Attempt all questions.) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 586 Td (-  Marks for each question are written on the right side.) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 571 Td (-  Write clear and to-the-point answers with examples where required.) Tj ET
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 544 Td (Q1.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 544 Td ([2 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 544 Td (Define Artificial Intelligence in your own words.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 529 Td (Introduction and Agents  |  Week 1  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 516 m 547 516 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 496 Td (Q2.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 496 Td ([2 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 496 Td (What is the difference between BFS and DFS?) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 481 Td (Search  |  Week 3  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 468 m 547 468 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 448 Td (Q3.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 448 Td ([5 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 448 Td (Explain admissible and consistent heuristics.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 433 Td (Search  |  Week 4  |  Medium) Tj ET
-0.82 0.89 0.85 RG 1 w 48 420 m 547 420 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 400 Td (Q4.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 400 Td ([2 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 400 Td (Define a Constraint Satisfaction Problem.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 385 Td (CSP  |  Week 5  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 372 m 547 372 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 352 Td (Q5.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 483.2 352 Td ([10 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 352 Td (Apply the Viterbi idea to find the most likely hidden state sequence in a) Tj ET
-0.06 0.14 0.11 rg BT /F1 11.5 Tf 82 337 Td (given example.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 322 Td (Markov Models  |  Week 6  |  Medium) Tj ET
-0.82 0.89 0.85 RG 1 w 48 309 m 547 309 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 289 Td (Q6.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 289 Td ([5 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 289 Td (Explain alpha-beta pruning with an example.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 274 Td (Adversarial Search  |  Week 7  |  Medium) Tj ET
-0.82 0.89 0.85 RG 1 w 48 261 m 547 261 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 241 Td (Q7.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 483.2 241 Td ([10 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 241 Td (Evaluate Genetic Algorithms for exam paper generation against random) Tj ET
-0.06 0.14 0.11 rg BT /F1 11.5 Tf 82 226 Td (selection.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 211 Td (Genetic Algorithms  |  Week 8  |  Hard) Tj ET
-0.82 0.89 0.85 RG 1 w 48 198 m 547 198 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 178 Td (Q8.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 178 Td ([2 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 178 Td (What is an activation function?) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 163 Td (Neural Networks  |  Week 11  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 150 m 547 150 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 130 Td (Q9.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 130 Td ([5 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 130 Td (Explain weights and bias in a neural network.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 115 Td (Neural Networks  |  Week 11  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 102 m 547 102 l S
+0.012 0.184 0.129 rg 0 772 595 70 re f
+0.04 0.66 0.40 rg 0 772 595 5 re f
+1 0.88 0.54 rg 48 777 42 3 re f
+1 1 1 rg BT /F2 23 Tf 48 814 Td (ExamForge AI) Tj ET
+0.78 0.93 0.85 rg BT /F1 9.5 Tf 48 795 Td (CS344L  |  TOPIC 14  |  GENETIC ALGORITHMS  |  WEEK 8) Tj ET
+1 1 1 rg BT /F2 10 Tf 430 814 Td (AIR UNIVERSITY) Tj ET
+0.78 0.93 0.85 rg BT /F1 9.5 Tf 458 795 Td (ISLAMABAD) Tj ET
+0.06 0.14 0.11 rg BT /F2 27 Tf 48 738 Td (Generated Exam Paper) Tj ET
+0.03 0.48 0.29 rg BT /F2 11 Tf 48 716 Td (Hussnain Ahmad  |  242816  |  BSCS V-C) Tj ET
+0.95 0.98 0.96 rg 48 640 118 58 re f
+0.04 0.66 0.40 rg 48 695 118 3 re f
+0.4 0.47 0.44 rg BT /F2 8 Tf 60 680 Td (TOTAL MARKS) Tj ET
+0.06 0.14 0.11 rg BT /F2 18 Tf 60 656 Td (50 / 50) Tj ET
+0.95 0.98 0.96 rg 175 640 118 58 re f
+0.04 0.66 0.40 rg 175 695 118 3 re f
+0.4 0.47 0.44 rg BT /F2 8 Tf 187 680 Td (TOPICS) Tj ET
+0.06 0.14 0.11 rg BT /F2 18 Tf 187 656 Td (8 / 10) Tj ET
+0.95 0.98 0.96 rg 302 640 118 58 re f
+0.04 0.66 0.40 rg 302 695 118 3 re f
+0.4 0.47 0.44 rg BT /F2 8 Tf 314 680 Td (QUESTIONS) Tj ET
+0.06 0.14 0.11 rg BT /F2 18 Tf 314 656 Td (11) Tj ET
+0.95 0.98 0.96 rg 429 640 118 58 re f
+0.04 0.66 0.40 rg 429 695 118 3 re f
+0.4 0.47 0.44 rg BT /F2 8 Tf 441 680 Td (FITNESS) Tj ET
+0.06 0.14 0.11 rg BT /F2 18 Tf 441 656 Td (100.00) Tj ET
+0.06 0.14 0.11 rg BT /F2 13 Tf 48 610 Td (Instructions) Tj ET
+0.25 0.34 0.3 rg BT /F1 10.5 Tf 58 593 Td (-  Attempt all questions.) Tj ET
+0.25 0.34 0.3 rg BT /F1 10.5 Tf 58 578 Td (-  Marks are written with every question.) Tj ET
+0.25 0.34 0.3 rg BT /F1 10.5 Tf 58 563 Td (-  Write clear answers with examples where required.) Tj ET
+0.985 0.995 0.99 rg 42 493 511 57 re f
+0.04 0.66 0.40 rg 42 493 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 493 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 534 Td (Q1) Tj ET
+0.90 0.97 0.93 rg 489 530 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 536 Td (2 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 534 Td (Define Artificial Intelligence in your own words.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 519 Td (Introduction and Agents  |  Week 1  |  Easy) Tj ET
+0.985 0.995 0.99 rg 42 454 511 57 re f
+0.04 0.66 0.40 rg 42 454 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 454 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 495 Td (Q2) Tj ET
+0.90 0.97 0.93 rg 489 491 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 497 Td (2 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 495 Td (What is the difference between BFS and DFS?) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 480 Td (Search  |  Week 3  |  Easy) Tj ET
+0.985 0.995 0.99 rg 42 415 511 57 re f
+0.04 0.66 0.40 rg 42 415 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 415 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 456 Td (Q3) Tj ET
+0.90 0.97 0.93 rg 489 452 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 458 Td (5 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 456 Td (Explain admissible and consistent heuristics.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 441 Td (Search  |  Week 4  |  Medium) Tj ET
+0.985 0.995 0.99 rg 42 376 511 57 re f
+0.04 0.66 0.40 rg 42 376 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 376 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 417 Td (Q4) Tj ET
+0.90 0.97 0.93 rg 489 413 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 419 Td (2 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 417 Td (Define a Constraint Satisfaction Problem.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 402 Td (CSP  |  Week 5  |  Easy) Tj ET
+0.985 0.995 0.99 rg 42 322 511 72 re f
+0.04 0.66 0.40 rg 42 322 5 72 re f
+0.88 0.93 0.90 RG 0.7 w 42 322 511 72 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 378 Td (Q5) Tj ET
+0.90 0.97 0.93 rg 489 374 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 380 Td (10 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 378 Td (Apply the Viterbi idea to find the most likely hidden state sequence in a) Tj ET
+0.06 0.14 0.11 rg BT /F1 11.5 Tf 96 363 Td (given example.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 348 Td (Markov Models  |  Week 6  |  Medium) Tj ET
+0.985 0.995 0.99 rg 42 283 511 57 re f
+0.04 0.66 0.40 rg 42 283 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 283 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 324 Td (Q6) Tj ET
+0.90 0.97 0.93 rg 489 320 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 326 Td (5 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 324 Td (Explain alpha-beta pruning with an example.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 309 Td (Adversarial Search  |  Week 7  |  Medium) Tj ET
+0.985 0.995 0.99 rg 42 229 511 72 re f
+0.04 0.66 0.40 rg 42 229 5 72 re f
+0.88 0.93 0.90 RG 0.7 w 42 229 511 72 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 285 Td (Q7) Tj ET
+0.90 0.97 0.93 rg 489 281 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 287 Td (10 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 285 Td (Evaluate Genetic Algorithms for exam paper generation against random) Tj ET
+0.06 0.14 0.11 rg BT /F1 11.5 Tf 96 270 Td (selection.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 255 Td (Genetic Algorithms  |  Week 8  |  Hard) Tj ET
+0.985 0.995 0.99 rg 42 190 511 57 re f
+0.04 0.66 0.40 rg 42 190 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 190 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 231 Td (Q8) Tj ET
+0.90 0.97 0.93 rg 489 227 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 233 Td (2 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 231 Td (What is an activation function?) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 216 Td (Neural Networks  |  Week 11  |  Easy) Tj ET
+0.985 0.995 0.99 rg 42 151 511 57 re f
+0.04 0.66 0.40 rg 42 151 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 151 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 192 Td (Q9) Tj ET
+0.90 0.97 0.93 rg 489 188 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 194 Td (5 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 192 Td (Explain weights and bias in a neural network.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 177 Td (Neural Networks  |  Week 11  |  Easy) Tj ET
+0.985 0.995 0.99 rg 42 112 511 57 re f
+0.04 0.66 0.40 rg 42 112 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 112 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 153 Td (Q10) Tj ET
+0.90 0.97 0.93 rg 489 149 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 155 Td (2 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 153 Td (What is regression?) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 138 Td (Machine Learning  |  Week 15  |  Easy) Tj ET
 0.82 0.89 0.85 RG 1 w 48 48 m 547 48 l S
 0.40 0.47 0.44 rg BT /F1 8.5 Tf 48 34 Td (Hussnain Ahmad \(242816\) | BSCS V-C | ExamForge AI    Page 1 of 2) Tj ET
 endstream
@@ -76,27 +127,29 @@ endobj
 << /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
 endobj
 5 0 obj
-<< /Length 1532 >>
+<< /Length 1488 >>
 stream
-0.024 0.239 0.165 rg 0 782 595 60 re f
-1 1 1 rg BT /F2 20 Tf 48 812 Td (ExamForge AI) Tj ET
-0.78 0.93 0.85 rg BT /F1 10 Tf 48 795 Td (CS344L Artificial Intelligence Lab  |  Topic 14  |  Genetic Algorithms) Tj ET
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 752 Td (Q10.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 752 Td ([2 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 752 Td (What is regression?) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 737 Td (Machine Learning  |  Week 15  |  Easy) Tj ET
-0.82 0.89 0.85 RG 1 w 48 724 m 547 724 l S
-0.03 0.48 0.29 rg BT /F2 12 Tf 48 704 Td (Q11.) Tj ET
-0.06 0.14 0.11 rg BT /F2 11 Tf 489.58 704 Td ([5 marks]) Tj ET
-0.06 0.14 0.11 rg BT /F2 11.5 Tf 82 704 Td (Differentiate between classification and regression.) Tj ET
-0.4 0.47 0.44 rg BT /F1 9.5 Tf 82 689 Td (Machine Learning  |  Week 14  |  Medium) Tj ET
-0.82 0.89 0.85 RG 1 w 48 676 m 547 676 l S
-0.06 0.14 0.11 rg BT /F2 14 Tf 48 652 Td (Paper Summary) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 633 Td (-  Questions selected: 11) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 617 Td (-  Total marks: 50 / 50) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 601 Td (-  Topics covered: 8 / 10) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 585 Td (-  Difficulty mix: Easy 30.0%, Medium 50.0%, Hard 20.0%) Tj ET
-0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 569 Td (-  Genetic Algorithm fitness score: 100.00) Tj ET
+0.012 0.184 0.129 rg 0 772 595 70 re f
+0.04 0.66 0.40 rg 0 772 595 5 re f
+1 0.88 0.54 rg 48 777 42 3 re f
+1 1 1 rg BT /F2 23 Tf 48 814 Td (ExamForge AI) Tj ET
+0.78 0.93 0.85 rg BT /F1 9.5 Tf 48 795 Td (CS344L  |  TOPIC 14  |  GENETIC ALGORITHMS  |  WEEK 8) Tj ET
+1 1 1 rg BT /F2 10 Tf 430 814 Td (AIR UNIVERSITY) Tj ET
+0.78 0.93 0.85 rg BT /F1 9.5 Tf 458 795 Td (ISLAMABAD) Tj ET
+0.985 0.995 0.99 rg 42 697 511 57 re f
+0.04 0.66 0.40 rg 42 697 5 57 re f
+0.88 0.93 0.90 RG 0.7 w 42 697 511 57 re S
+0.03 0.48 0.29 rg BT /F2 12 Tf 58 738 Td (Q11) Tj ET
+0.90 0.97 0.93 rg 489 734 58 20 re f
+0.02 0.35 0.21 rg BT /F2 9.5 Tf 498 740 Td (5 marks) Tj ET
+0.06 0.14 0.11 rg BT /F2 11.5 Tf 96 738 Td (Differentiate between classification and regression.) Tj ET
+0.4 0.47 0.44 rg BT /F1 9.5 Tf 96 723 Td (Machine Learning  |  Week 14  |  Medium) Tj ET
+0.06 0.14 0.11 rg BT /F2 14 Tf 48 695 Td (Paper Summary) Tj ET
+0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 676 Td (-  Questions selected: 11) Tj ET
+0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 660 Td (-  Total marks: 50 / 50) Tj ET
+0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 644 Td (-  Topics covered: 8 / 10) Tj ET
+0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 628 Td (-  Difficulty mix: Easy 30.0%, Medium 50.0%, Hard 20.0%) Tj ET
+0.06 0.14 0.11 rg BT /F1 10.5 Tf 58 612 Td (-  Genetic Algorithm fitness score: 100.00) Tj ET
 0.82 0.89 0.85 RG 1 w 48 48 m 547 48 l S
 0.40 0.47 0.44 rg BT /F1 8.5 Tf 48 34 Td (Hussnain Ahmad \(242816\) | BSCS V-C | ExamForge AI    Page 2 of 2) Tj ET
 endstream
@@ -116,13 +169,13 @@ xref
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000004689 00000 n 
-0000004825 00000 n 
-0000006409 00000 n 
-0000006545 00000 n 
-0000006608 00000 n 
+0000006583 00000 n 
+0000006719 00000 n 
+0000008259 00000 n 
+0000008395 00000 n 
+0000008458 00000 n 
 trailer
 << /Size 9 /Root 8 0 R >>
 startxref
-6657
+8507
 %%EOF

@@ -38,44 +38,48 @@ def build_pdf(paper):
             pages.append(ops)
         ops = []
         y = 842
-        # Green header band
-        ops.append("0.024 0.239 0.165 rg 0 782 595 60 re f")
-        ops.append("1 1 1 rg BT /F2 20 Tf 48 812 Td (ExamForge AI) Tj ET")
+        # Premium green header with gold accent
+        ops.append("0.012 0.184 0.129 rg 0 772 595 70 re f")
+        ops.append("0.04 0.66 0.40 rg 0 772 595 5 re f")
+        ops.append("1 0.88 0.54 rg 48 777 42 3 re f")
+        ops.append("1 1 1 rg BT /F2 23 Tf 48 814 Td (ExamForge AI) Tj ET")
         ops.append(
-            "0.78 0.93 0.85 rg BT /F1 10 Tf 48 795 Td "
-            "(CS344L Artificial Intelligence Lab  |  Topic 14  |  Genetic Algorithms) Tj ET"
+            "0.78 0.93 0.85 rg BT /F1 9.5 Tf 48 795 Td "
+            "(CS344L  |  TOPIC 14  |  GENETIC ALGORITHMS  |  WEEK 8) Tj ET"
         )
-        y = 752
+        ops.append("1 1 1 rg BT /F2 10 Tf 430 814 Td (AIR UNIVERSITY) Tj ET")
+        ops.append("0.78 0.93 0.85 rg BT /F1 9.5 Tf 458 795 Td (ISLAMABAD) Tj ET")
+        y = 738
         if first:
-            text("Air University, Islamabad", 48, y, 15, bold=True)
-            y -= 20
-            text("Department of Computer Science", 48, y, 11, color=(0.35, 0.42, 0.38))
+            text("Generated Exam Paper", 48, y, 27, bold=True)
+            y -= 22
+            text("Hussnain Ahmad  |  242816  |  BSCS V-C", 48, y, 11, bold=True, color=(0.03, 0.48, 0.29))
             y -= 28
-            text("Generated Exam Paper", 48, y, 22, bold=True)
-            y -= 24
-            text(
-                f"Total Marks: {total} / {target}    Topics Covered: {topics} / 10    "
-                f"Fitness Score: {float(score):.2f}",
-                48, y, 11, bold=True, color=(0.03, 0.48, 0.29),
-            )
-            y -= 20
-            text(
-                "Student: Hussnain Ahmad (242816)  |  BSCS V-C  |  Generated using a Genetic Algorithm",
-                48, y, 10, color=(0.35, 0.42, 0.38),
-            )
-            y -= 18
-            line(48, y, 547)
-            y -= 24
+            # Summary cards
+            cards = [
+                ("TOTAL MARKS", f"{total} / {target}"),
+                ("TOPICS", f"{topics} / 10"),
+                ("QUESTIONS", str(len(questions))),
+                ("FITNESS", f"{float(score):.2f}"),
+            ]
+            card_w = 118
+            for i, (label, value) in enumerate(cards):
+                x = 48 + i * (card_w + 9)
+                ops.append(f"0.95 0.98 0.96 rg {x} {y-48} {card_w} 58 re f")
+                ops.append(f"0.04 0.66 0.40 rg {x} {y+7} {card_w} 3 re f")
+                text(label, x + 12, y - 8, 8, bold=True, color=(0.40, 0.47, 0.44))
+                text(value, x + 12, y - 32, 18, bold=True)
+            y -= 78
             text("Instructions", 48, y, 13, bold=True)
             y -= 17
             for instruction in [
                 "Attempt all questions.",
-                "Marks for each question are written on the right side.",
-                "Write clear and to-the-point answers with examples where required.",
+                "Marks are written with every question.",
+                "Write clear answers with examples where required.",
             ]:
-                text("-  " + instruction, 58, y, 10.5)
+                text("-  " + instruction, 58, y, 10.5, color=(0.25, 0.34, 0.30))
                 y -= 15
-            y -= 12
+            y -= 14
 
     def text(value, x, yy, size=11, bold=False, color=(0.06, 0.14, 0.11)):
         font = "F2" if bold else "F1"
@@ -95,25 +99,31 @@ def build_pdf(paper):
 
     for number, question in enumerate(questions, start=1):
         wrapped = textwrap.wrap(str(question.get("question", "")), width=78) or [""]
-        needed = 34 + len(wrapped) * 15
+        needed = 58 + len(wrapped) * 15
         if y - needed < 72:
             new_page()
 
-        text(f"Q{number}.", 48, y, 12, bold=True, color=(0.03, 0.48, 0.29))
-        right_text(f"[{question.get('marks', 0)} marks]", y, 11)
+        card_top = y + 16
+        card_height = 42 + len(wrapped) * 15
+        ops.append(f"0.985 0.995 0.99 rg 42 {card_top-card_height} 511 {card_height} re f")
+        ops.append(f"0.04 0.66 0.40 rg 42 {card_top-card_height} 5 {card_height} re f")
+        ops.append(f"0.88 0.93 0.90 RG 0.7 w 42 {card_top-card_height} 511 {card_height} re S")
+        text(f"Q{number}", 58, y, 12, bold=True, color=(0.03, 0.48, 0.29))
+        marks_label = f"{question.get('marks', 0)} marks"
+        pill_w = 58
+        ops.append(f"0.90 0.97 0.93 rg {547-pill_w} {y-4} {pill_w} 20 re f")
+        text(marks_label, 547-pill_w+9, y+2, 9.5, bold=True, color=(0.02, 0.35, 0.21))
         first = True
         for part in wrapped:
-            text(part, 82, y, 11.5, bold=first)
+            text(part, 96, y, 11.5, bold=first)
             y -= 15
             first = False
         meta = (
             f"{question.get('topic', '')}  |  Week {question.get('week', '')}  |  "
             f"{question.get('difficulty', '')}"
         )
-        text(meta, 82, y, 9.5, color=(0.40, 0.47, 0.44))
-        y -= 13
-        line(48, y, 547)
-        y -= 20
+        text(meta, 96, y, 9.5, color=(0.40, 0.47, 0.44))
+        y -= 24
 
     if y < 120:
         new_page()
