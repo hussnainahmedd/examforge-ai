@@ -111,6 +111,44 @@ input{background:#f3f7f4;border-color:transparent}input:focus{background:#fff}
 .question:hover{border-color:#bcdcc9;box-shadow:0 12px 28px rgba(6,61,42,.07)}
 footer{background:transparent;border-top:0;padding-top:4px}
 @media(max-width:980px){.hero-grid{padding:28px}}
+
+/* Compact student dashboard alignment */
+body{background:#eef3f0;font-family:"Segoe UI",Arial,sans-serif}
+.wrap{width:min(1280px,96vw)}
+.topbar{background:#075c3a;color:#fff;position:static}
+.topbar-in{padding:8px 0}.logo{width:34px;height:34px;border-radius:8px;background:#fff;color:#075c3a}
+.brand small{color:#cdeeda}.pill{padding:5px 9px;font-size:12px}
+.hero{padding:14px 0 12px}
+.hero-grid{display:block;background:#fff;color:var(--ink);border:1px solid #d7e4dc;border-left:6px solid #087a4b;border-radius:14px;padding:16px 20px;box-shadow:none}
+.hero-grid:after{display:none}
+.eyebrow{color:#087a4b;font-size:11px;letter-spacing:.08em}
+h1{font-family:"Segoe UI",Arial,sans-serif;font-size:34px;letter-spacing:-.02em;margin:2px 0 3px}
+h1 .accent{color:#087a4b}.lead{color:#52665c;font-size:14.5px}
+.layout{grid-template-columns:300px 1fr;gap:14px;padding-bottom:24px}
+.card{border-radius:14px;box-shadow:0 4px 14px rgba(6,61,42,.06)}
+.panel{padding:16px}.controls{top:12px}
+h2{font-size:19px}h3{font-size:16px}
+.field{margin-top:10px}input{padding:9px 10px;border-radius:8px;background:#fff;border:1px solid #cfded5}
+.preset{padding:8px;border-radius:8px}.preset.active{background:#087a4b}
+.actions{grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.actions .primary:first-child{grid-column:1/-1}
+.btn{padding:10px 8px;border-radius:8px;font-size:13.5px}
+.primary{background:#087a4b;box-shadow:none}
+.summary{grid-template-columns:150px 1fr;gap:16px;padding:16px;margin-bottom:12px;background:#fff}
+.ring{width:122px;height:122px;box-shadow:none}.ring:before{inset:10px}
+.ring-in strong{font-size:29px}.verdict{margin-top:7px;font-size:14px}
+.kpis{gap:9px;margin-top:10px}.kpi{padding:11px;border-radius:10px;background:#f6faf7}
+.kpi strong{font-size:22px}.topics{margin-top:10px}.topic-chip{padding:4px 8px;font-size:12px}
+.grid-two{gap:12px;margin-bottom:12px}canvas{height:145px}
+.stack{height:14px;margin:12px 0 9px}
+.compare{padding:16px;margin-bottom:12px}.method{padding:13px;border-radius:10px}.method strong{font-size:30px}
+.paper-list{grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.question{padding:11px;border-radius:10px;background:#fff;grid-template-columns:34px 1fr auto;gap:9px}
+.question:hover{box-shadow:none}.qnum{width:30px;height:30px;border-radius:7px}
+.question p{font-size:14px}.marks strong{font-size:17px}
+footer{padding:14px 0;background:#fff;border-top:1px solid var(--line)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.controls{position:static}.paper-list{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{width:94vw}h1{font-size:29px}.hero-grid{padding:14px}.summary{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,1fr)}.kpi{padding:9px}.kpi strong{font-size:18px}.actions{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -124,9 +162,9 @@ footer{background:transparent;border-top:0;padding-top:4px}
 <div>
 <div class="eyebrow">CS344L · Topic 14 · Week 8</div>
 <h1>ExamForge <span class="accent">AI</span></h1>
-<p class="lead">Genetic Algorithm exam paper generator.</p>
+<p class="lead">Genetic Algorithm exam paper generator &nbsp;·&nbsp; Hussnain Ahmad (242816) · BSCS V-C · Air University Islamabad</p>
 </div>
-<aside class="student"><span>Student</span><strong>Hussnain Ahmad</strong><p>Roll No. 242816 · BSCS V-C<br>Air University, Islamabad, Pakistan<br>Topic 14 — Exam Paper Generator</p></aside>
+
 </div>
 </div></header>
 
