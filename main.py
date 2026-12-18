@@ -1,22 +1,6 @@
-"""
-ExamForge AI - main program (command-line menu).
-
-CS344L Artificial Intelligence Lab, Topic 14 - Exam Paper Generator
-Hussnain Ahmad (242816), BSCS V-C, Air University Islamabad
-
-How to run (PyCharm):
-    1. Open this project folder in PyCharm.
-    2. Make sure questions.csv is in the same folder as main.py.
-    3. Right-click main.py -> Run 'main'   (or press the green Run button)
-    4. Use the menu: 1 = generate paper, 2 = GA vs random comparison,
-       3 = failure test, 4 = exit.
-    Note: option 2 also saves convergence.png and comparison.png.
-    It needs matplotlib (pip install matplotlib). Options 1 and 3 work
-    without it.
-"""
-
 import statistics
 import time
+from pathlib import Path
 
 from exam_generator import (
     fitness,
@@ -27,8 +11,8 @@ from exam_generator import (
 )
 
 
+# Paper display
 def print_paper(chromosome, questions, target_marks=50, min_topics=8):
-    """Print the generated paper in a simple readable format."""
     summary = paper_summary(chromosome, questions)
     score = fitness(chromosome, questions, target_marks, min_topics)
 
@@ -53,15 +37,15 @@ def print_paper(chromosome, questions, target_marks=50, min_topics=8):
     print(f"Fitness score: {score:.2f}")
 
 
+# Graphs and method comparison
 def save_graphs(history, ga_scores, random_scores):
-    """Save the two result graphs as PNG files (needs matplotlib)."""
     try:
         import matplotlib.pyplot as plt
     except ImportError:
         print("matplotlib is not installed, so graphs were not saved.")
         return
 
-    # Graph 1: best fitness of the GA in every generation.
+
     plt.figure()
     plt.plot(history)
     plt.xlabel("Generation")
@@ -72,7 +56,7 @@ def save_graphs(history, ga_scores, random_scores):
     plt.savefig("convergence.png", dpi=150)
     plt.close()
 
-    # Graph 2: mean best fitness, GA vs random search.
+
     plt.figure()
     means = [statistics.mean(ga_scores), statistics.mean(random_scores)]
     bars = plt.bar(["Genetic Algorithm", "Random Search"], means)
@@ -94,11 +78,6 @@ def save_graphs(history, ga_scores, random_scores):
 
 
 def compare_methods(questions, runs=20):
-    """
-    Fair comparison: run GA and random search with the same seeds.
-    Random search gets 9060 trials, the same number of papers the GA
-    evaluates (60 x 151), so neither method gets extra chances.
-    """
     ga_scores = []
     random_scores = []
     ga_times = []
@@ -136,13 +115,8 @@ def compare_methods(questions, runs=20):
     return ga_scores, random_scores
 
 
+# Failure test
 def failure_test(questions):
-    """
-    Honest failure case: ask for a 500-mark paper when the whole bank
-    only has 440 marks. The GA can only select what exists, so it
-    fails to reach the target. This shows the limit of the method:
-    the quality of the paper depends on the quality/size of the bank.
-    """
     print("\nFailure Test: requesting a 500-mark paper")
     print("The complete question bank contains only 440 marks.")
     chromosome, _ = run_ga(questions, seed=42, target_marks=500)
@@ -155,8 +129,9 @@ def failure_test(questions):
     print("Result: the GA cannot create marks that do not exist in the bank.")
 
 
+# Main menu
 def main():
-    questions = load_questions("questions.csv")
+    questions = load_questions(str(Path(__file__).resolve().parent / "questions.csv"))
     print("=" * 70)
     print("ExamForge AI - Genetic Algorithm Exam Paper Generator")
     print("CS344L Artificial Intelligence Lab | Topic 14")

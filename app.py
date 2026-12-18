@@ -1,17 +1,3 @@
-"""
-ExamForge AI - web frontend (interface).
-
-CS344L Artificial Intelligence Lab, Topic 14 - Exam Paper Generator
-Hussnain Ahmad (242816), BSCS V-C, Air University Islamabad
-
-How to run:
-    python app.py
-
-Then open http://localhost:8000 in your browser.
-No extra library is needed: this file uses only Python's built-in
-http.server, and all Genetic Algorithm logic stays in exam_generator.py.
-"""
-
 import json
 import statistics
 import time
@@ -28,10 +14,12 @@ from exam_generator import (
     run_random_search,
 )
 
+# Local setup
 BASE_DIR = Path(__file__).resolve().parent
 QUESTIONS = load_questions(str(BASE_DIR / "questions.csv"))
 
 
+# Paper generation, comparison and failure test
 def paper_payload(chromosome, target_marks=50, min_topics=8, history=None):
     summary = paper_summary(chromosome, QUESTIONS)
     return {
@@ -122,14 +110,13 @@ def failure_test():
     return result
 
 
-
-# Reuse the same PDF builder that Vercel uses in api/pdf.py.
 _pdf_spec = importlib.util.spec_from_file_location("examforge_pdf", BASE_DIR / "api" / "pdf.py")
 _pdf_module = importlib.util.module_from_spec(_pdf_spec)
 _pdf_spec.loader.exec_module(_pdf_module)
 build_pdf = _pdf_module.build_pdf
 
 
+# Local web server
 class Handler(BaseHTTPRequestHandler):
     def send_json(self, data, status=200):
         body = json.dumps(data).encode("utf-8")

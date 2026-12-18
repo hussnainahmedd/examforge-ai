@@ -1,16 +1,11 @@
-"""Self-contained Vercel function for ExamForge AI.
-
-The question bank and GA logic are embedded in this file so Vercel does
-not need to bundle questions.csv or import another project module.
-The readable source version remains in exam_generator.py + questions.csv.
-"""
-
 import json
 import random
 import statistics
 import time
 from collections import Counter
 from http.server import BaseHTTPRequestHandler
+
+# Question bank
 
 QUESTIONS = [
     {
@@ -655,16 +650,15 @@ QUESTIONS = [
     }
 ]
 
+# Paper summary and fitness
 TARGET_DIFFICULTY = {"Easy": 30, "Medium": 50, "Hard": 20}
 
 
 def selected_questions(chromosome, questions):
-    """Return only the questions whose bit is 1 in the chromosome."""
     return [q for bit, q in zip(chromosome, questions) if bit == 1]
 
 
 def paper_summary(chromosome, questions):
-    """Calculate marks, topic coverage and difficulty mix of a paper."""
     selected = selected_questions(chromosome, questions)
     total_marks = sum(q["marks"] for q in selected)
     topics = {q["topic"] for q in selected}
@@ -691,15 +685,6 @@ def paper_summary(chromosome, questions):
 
 
 def fitness(chromosome, questions, target_marks=50, min_topics=8):
-    """
-    Fitness score of one paper. Higher is better, 100 is perfect.
-
-    Start from 100 and subtract penalties:
-      - marks penalty:      2 points for every mark away from the target
-      - topic penalty:      5 points for every missing topic (below 8)
-      - difficulty penalty: 0.4 x total difference from the 30/50/20 mix
-    An empty paper gets -100 so it is never selected.
-    """
     summary = paper_summary(chromosome, questions)
 
     if summary["question_count"] == 0:
@@ -718,28 +703,18 @@ def fitness(chromosome, questions, target_marks=50, min_topics=8):
     return 100 - marks_penalty - topic_penalty - difficulty_penalty
 
 
+# Genetic algorithm operators
 def random_chromosome(rng, size, select_probability=0.12):
-    """
-    Make one random paper. Each question is selected with probability
-    0.12, so a random paper has about 80 x 0.12 = 9.6 questions, which
-    is close to the size of a real 50-mark paper in this bank.
-    """
     return [1 if rng.random() < select_probability else 0 for _ in range(size)]
 
 
 def tournament_selection(population, scores, rng, tournament_size=3):
-    """Pick 3 random papers and return the fittest one as a parent."""
     candidates = rng.sample(range(len(population)), tournament_size)
     winner = max(candidates, key=lambda index: scores[index])
     return population[winner][:]
 
 
 def crossover(parent1, parent2, rng, crossover_rate=0.8):
-    """
-    Single-point crossover: choose one cut point and swap the tails of
-    the two parents to make two children. With probability 0.2 the
-    parents are copied unchanged.
-    """
     if rng.random() > crossover_rate:
         return parent1[:], parent2[:]
 
@@ -750,7 +725,6 @@ def crossover(parent1, parent2, rng, crossover_rate=0.8):
 
 
 def mutate(chromosome, rng, mutation_rate=0.02):
-    """Flip each bit with probability 0.02 (add/remove a question)."""
     child = chromosome[:]
     for i in range(len(child)):
         if rng.random() < mutation_rate:
@@ -758,6 +732,7 @@ def mutate(chromosome, rng, mutation_rate=0.02):
     return child
 
 
+# Genetic algorithm and random-search baseline
 def run_ga(
     questions,
     seed=42,
@@ -766,15 +741,6 @@ def run_ga(
     population_size=60,
     generations=150,
 ):
-    """
-    Run the Genetic Algorithm.
-
-    Population = 60 papers, generations = 150.
-    Elitism: the best 2 papers of every generation go to the next
-    generation unchanged, so the best fitness never goes down.
-    Returns the best chromosome and the best-fitness history
-    (used for the convergence graph).
-    """
     rng = random.Random(seed)
     population = [
         random_chromosome(rng, len(questions)) for _ in range(population_size)
@@ -795,7 +761,7 @@ def run_ga(
         ranked = sorted(
             range(population_size), key=lambda i: scores[i], reverse=True
         )
-        # Elitism: keep the top 2 papers as they are.
+
         new_population = [population[ranked[0]][:], population[ranked[1]][:]]
 
         while len(new_population) < population_size:
@@ -819,12 +785,6 @@ def run_random_search(
     min_topics=8,
     trials=9060,
 ):
-    """
-    Baseline method: generate completely random papers and keep the
-    best one. trials = 9060 because the GA evaluates
-    60 papers x 151 generations = 9060 papers, so both methods get
-    the same number of chances (equal-evaluation comparison).
-    """
     rng = random.Random(seed)
     best_chromosome = None
     best_score = -10**9
@@ -839,6 +799,7 @@ def run_random_search(
     return best_chromosome, best_score
 
 
+# API actions
 def paper_payload(chromosome, target_marks=50, min_topics=8, history=None):
     summary = paper_summary(chromosome, QUESTIONS)
     return {
@@ -893,6 +854,7 @@ def failure_test():
         "500-mark paper is impossible. The GA cannot create marks that do not exist in the bank.")
     return result
 
+# API request handler
 def read_json(handler):
     length = int(handler.headers.get("Content-Length", 0))
     raw = handler.rfile.read(length) if length else b"{}"

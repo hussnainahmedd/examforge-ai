@@ -1,14 +1,9 @@
-"""Generate a complete ExamForge AI exam paper as a PDF.
-
-Self-contained Vercel function: it builds a valid multi-page PDF using
-only Python's standard library, so no PDF package is required.
-"""
-
 import json
 import textwrap
 from http.server import BaseHTTPRequestHandler
 
 
+# PDF generation
 def pdf_escape(text):
     return (
         str(text)
@@ -27,7 +22,7 @@ def build_pdf(paper):
     topics = paper.get("topics_covered", len({q.get("topic") for q in questions}))
     score = paper.get("score", 0)
 
-    # Each page is a list of PDF drawing commands. A4 = 595 x 842 points.
+
     pages = []
     ops = []
     y = 842
@@ -38,7 +33,7 @@ def build_pdf(paper):
             pages.append(ops)
         ops = []
         y = 842
-        # Premium green header with gold accent
+
         ops.append("0.012 0.184 0.129 rg 0 772 595 70 re f")
         ops.append("0.04 0.66 0.40 rg 0 772 595 5 re f")
         ops.append("1 0.88 0.54 rg 48 777 42 3 re f")
@@ -55,7 +50,7 @@ def build_pdf(paper):
             y -= 22
             text("Hussnain Ahmad  |  242816  |  BSCS V-C", 48, y, 11, bold=True, color=(0.03, 0.48, 0.29))
             y -= 28
-            # Summary cards
+
             cards = [
                 ("TOTAL MARKS", f"{total} / {target}"),
                 ("TOPICS", f"{topics} / 10"),
@@ -147,7 +142,7 @@ def build_pdf(paper):
 
     pages.append(ops)
 
-    # Add page footers after pagination is known.
+
     total_pages = len(pages)
     for index, page_ops in enumerate(pages, start=1):
         footer = (
@@ -191,7 +186,7 @@ def build_pdf(paper):
     )
     catalog_id = add_object(f"<< /Type /Catalog /Pages {pages_id} 0 R >>")
 
-    # Fill the Pages parent reference now that its object number is known.
+
     objects = [
         body.replace(b"{pages}", str(pages_id).encode()) if isinstance(body, bytes) else body
         for body in objects
@@ -217,6 +212,7 @@ def build_pdf(paper):
     return bytes(output)
 
 
+# API request handler
 class handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:

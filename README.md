@@ -110,22 +110,37 @@ full-paper PDF download button and a text download button.
 - `exam_generator.py` contains the actual Genetic Algorithm logic.
 - `api/pdf.py` generates the complete exam paper as a proper PDF.
 
-## How to Run Locally
+## How to Run Locally (Windows)
 
-Interface:
+Clone the project:
 
-1. Run `python app.py` in this folder.
-2. Open http://localhost:8000 in your browser.
+```powershell
+git clone https://github.com/hussnainahmedd/examforge-ai.git
+cd examforge-ai
+pip install -r requirements.txt
+```
 
-Offline backup in PyCharm:
+Web interface:
 
-1. Open this project folder in PyCharm.
-2. Right-click `main.py` and choose **Run 'main'**.
-3. Menu: `1` generate 50-mark paper, `2` compare GA with random search
-   (20 runs, also saves the two graphs), `3` failure test, `4` exit.
+```powershell
+python app.py
+```
 
-The interface needs no extra library. Only menu option 2 in `main.py` needs
-matplotlib for saving graph files (`pip install matplotlib`).
+Then open http://localhost:8000 in your browser.
+
+PyCharm:
+
+1. Open the cloned `examforge-ai` folder in PyCharm.
+2. Right-click `main.py` and choose **Run 'main'**, or run `app.py` for the web interface.
+
+VS Code:
+
+1. Open the cloned `examforge-ai` folder in VS Code.
+2. Open `main.py` and press the Run button, or use the terminal commands above.
+
+Menu: `1` generate 50-mark paper, `2` compare GA with random search
+(20 runs, also saves the two graphs), `3` failure test, `4` exit.
+Only menu option 2 needs matplotlib, which is listed in `requirements.txt`.
 
 ## Course Outcomes
 
