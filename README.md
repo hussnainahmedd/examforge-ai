@@ -7,7 +7,7 @@
 **Student:** Hussnain Ahmad (242816), BSCS V-C
 **University:** Air University, Islamabad, Pakistan
 **Mode:** Solo
-**Live Interface:** https://examforge-ai-rust.vercel.app
+**Live Interface:** https://examforge-paper.vercel.app
 
 ## The Problem
 
@@ -96,7 +96,7 @@ bank only has 440 marks, so the GA selects all 80 questions and reaches
 
 ## Interface
 
-Live on Vercel: https://examforge-ai-rust.vercel.app
+Live on Vercel: https://examforge-paper.vercel.app
 
 The interface lets you change total marks, minimum topics, seed, population
 size and generations. It shows the generated paper, fitness score, difficulty
