@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ExamForge AI — CS344L Exam Paper Generator</title>
+<title>ExamForge AI — Exam Paper Generator</title>
 <meta name="description" content="Genetic Algorithm exam paper generator by Hussnain Ahmad, BSCS V-C, Air University Islamabad.">
 <style>
 :root{--ink:#10231b;--muted:#66786f;--line:#dfe9e3;--bg:#f3f7f4;--green:#087a4b;--green2:#0aa866;--dark:#063d2a;--amber:#e9a800;--orange:#dc5a2e;--soft:#eaf5ef;--shadow:0 18px 45px rgba(6,61,42,.09)}
@@ -153,14 +153,13 @@ footer{padding:14px 0;background:#fff;border-top:1px solid var(--line)}
 </head>
 <body>
 <div class="topbar"><div class="wrap topbar-in">
-<div class="brand"><div class="logo">E</div><div>ExamForge AI<small>CS344L · Topic 14</small></div></div>
-<div class="top-meta"><span class="pill green">Genetic Algorithms · Week 8</span><span class="pill">Air University Islamabad</span><span class="pill">BSCS V-C</span></div>
+<div class="brand"><div class="logo">E</div><div>ExamForge AI<small>Exam Paper Generator</small></div></div>
+<div class="top-meta"><span class="pill">Air University Islamabad</span><span class="pill">BSCS V-C</span></div>
 </div></div>
 
 <header class="hero"><div class="wrap">
 <div class="hero-grid">
 <div>
-<div class="eyebrow">CS344L · Topic 14 · Week 8</div>
 <h1>ExamForge <span class="accent">AI</span></h1>
 <p class="lead">Genetic Algorithm exam paper generator &nbsp;·&nbsp; Hussnain Ahmad (242816) · BSCS V-C · Air University Islamabad</p>
 </div>
@@ -248,7 +247,7 @@ footer{padding:14px 0;background:#fff;border-top:1px solid var(--line)}
 </main>
 
 <footer><div class="wrap footer-in">
-<span><strong>ExamForge AI</strong> · CS344L Topic 14 · Genetic Algorithms (Week 8)</span>
+<span><strong>ExamForge AI</strong></span>
 <span>Hussnain Ahmad (242816) · BSCS V-C · Air University Islamabad</span>
 </div></footer>
 
@@ -371,7 +370,7 @@ async function downloadPdf(){
 }
 function downloadPaper(){
   if(!currentPaper)return;
-  const lines=["ExamForge AI - Generated Exam Paper","CS344L Artificial Intelligence Lab | Topic 14","Hussnain Ahmad (242816) | BSCS V-C | Air University Islamabad","",
+  const lines=["ExamForge AI - Generated Exam Paper","Hussnain Ahmad (242816) | BSCS V-C | Air University Islamabad","",
     ...currentPaper.questions.map((q,i)=>`${i+1}. [${q.topic} | Week ${q.week} | ${q.difficulty} | ${q.marks} marks] ${q.question}`),"",
     `Total marks: ${currentPaper.total_marks} / ${currentPaper.target_marks}`,
     `Topics covered: ${currentPaper.topics_covered} / 10`,
