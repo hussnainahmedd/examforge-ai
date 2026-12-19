@@ -91,8 +91,6 @@ bank only has 440 marks, so the GA selects all 80 questions and reaches
 | `questions.csv` | 80-question CS344 question bank |
 | `convergence.png` | Best fitness per generation graph |
 | `comparison.png` | GA vs random search graph |
-| `242816_ExamForge_AI_Report.docx` | Project report |
-| `242816_ExamForge_AI_Viva_Prep.docx` | Viva preparation notes |
 
 ## Interface
 
