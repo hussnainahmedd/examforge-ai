@@ -300,7 +300,7 @@ function showPaper(data,title="Generated Exam Paper",subtitle=""){
   document.getElementById("resultTitle").textContent=title==="Generated Exam Paper"?"Result":title;
   document.getElementById("resultText").textContent="";
   document.getElementById("marks").textContent=`${data.total_marks} / ${data.target_marks}`;
-  document.getElementById("marksNote").textContent=data.total_marks===data.target_marks?"Exact target":"Below target";
+  document.getElementById("marksNote").textContent=data.total_marks===data.target_marks?"Exact target":data.target_marks>440?"Bank total is only 440 marks":"Below target";
   document.getElementById("topics").textContent=`${data.topics_covered} / 10`;
   document.getElementById("count").textContent=data.question_count;
   document.getElementById("paperTitle").textContent=title;

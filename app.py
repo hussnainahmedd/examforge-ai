@@ -44,7 +44,7 @@ def generate_paper(data):
     population_size = int(data.get("population_size", 60))
     generations = int(data.get("generations", 150))
 
-    target_marks = max(10, min(200, target_marks))
+    target_marks = max(10, min(10000, target_marks))
     min_topics = max(1, min(10, min_topics))
     population_size = max(10, min(120, population_size))
     generations = max(10, min(300, generations))

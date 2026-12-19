@@ -814,7 +814,7 @@ def paper_payload(chromosome, target_marks=50, min_topics=8, history=None):
     }
 
 def generate_paper(data):
-    target_marks = max(10, min(200, int(data.get("target_marks", 50))))
+    target_marks = max(10, min(10000, int(data.get("target_marks", 50))))
     min_topics = max(1, min(10, int(data.get("min_topics", 8))))
     seed = int(data.get("seed", 42))
     population_size = max(10, min(120, int(data.get("population_size", 60))))
