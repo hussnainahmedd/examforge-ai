@@ -103,7 +103,7 @@ Ask for a **500-mark** paper and the system reaches **440 / 500** with fitness *
 | Part | Technology | Why |
 |---|---|---|
 | Algorithm | Python | Short, readable Genetic Algorithm and CSV handling |
-| Frontend | HTML, CSS, JavaScript | One page is enough — no heavy framework needed |
+| Frontend | HTML, CSS, JavaScript | Separate files, no heavy framework needed |
 | Question bank | CSV | 80 fixed questions do not need a database |
 | Hosting | Vercel | Free, connected to GitHub, one link to share |
 
@@ -137,7 +137,9 @@ In **VS Code** or **PyCharm**, open the cloned folder and run `app.py` for the w
 
 ```text
 examforge-ai/
-├── index.html            Web interface
+├── index.html            Web interface structure
+├── style.css             Interface styling
+├── script.js             Interface actions
 ├── app.py                Local web server (no extra library)
 ├── main.py               Command-line menu
 ├── exam_generator.py     Genetic Algorithm, fitness, random-search baseline
