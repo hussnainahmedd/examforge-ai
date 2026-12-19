@@ -296,7 +296,7 @@ function showPaper(data,title="Generated Exam Paper",subtitle=""){
   currentPaper=data;
   document.getElementById("fitnessRing").style.setProperty("--score",Math.max(0,Math.min(100,data.score)));
   document.getElementById("fitness").textContent=data.score.toFixed(2);
-  document.getElementById("verdict").textContent=data.score>=100?"Perfect paper found":data.score>=90?"Very good paper":data.score>=70?"Good paper, some penalties":"Target could not be fully reached";
+  document.getElementById("verdict").textContent=data.target_marks>440?"Target could not be reached — bank total is 440":data.score>=100?"Perfect paper found":data.score>=90?"Very good paper":data.score>=70?"Good paper, some penalties":"Target could not be fully reached";
   document.getElementById("resultTitle").textContent=title==="Generated Exam Paper"?"Result":title;
   document.getElementById("resultText").textContent="";
   document.getElementById("marks").textContent=`${data.total_marks} / ${data.target_marks}`;
