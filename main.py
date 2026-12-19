@@ -134,7 +134,7 @@ def main():
     questions = load_questions(str(Path(__file__).resolve().parent / "questions.csv"))
     print("=" * 70)
     print("ExamForge AI - Genetic Algorithm Exam Paper Generator")
-    print("CS344L Artificial Intelligence Lab | Topic 14")
+    print("Artificial Intelligence Lab")
     print("Hussnain Ahmad (242816) | BSCS V-C | Air University Islamabad")
     print("=" * 70)
     print(f"Loaded {len(questions)} questions from questions.csv")

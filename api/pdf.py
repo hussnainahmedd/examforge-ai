@@ -40,7 +40,7 @@ def build_pdf(paper):
         ops.append("1 1 1 rg BT /F2 23 Tf 48 814 Td (ExamForge AI) Tj ET")
         ops.append(
             "0.78 0.93 0.85 rg BT /F1 9.5 Tf 48 795 Td "
-            "(CS344L  |  TOPIC 14  |  GENETIC ALGORITHMS  |  WEEK 8) Tj ET"
+            "(GENETIC ALGORITHMS) Tj ET"
         )
         ops.append("1 1 1 rg BT /F2 10 Tf 430 814 Td (AIR UNIVERSITY) Tj ET")
         ops.append("0.78 0.93 0.85 rg BT /F1 9.5 Tf 458 795 Td (ISLAMABAD) Tj ET")
